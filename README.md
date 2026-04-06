@@ -308,6 +308,51 @@ Tools that add vowel points (niqqud) to unpointed Hebrew text — useful as a pr
 
 ---
 
+## MCP Servers
+
+Model Context Protocol servers exposing translation tooling to AI agents.
+
+### DeepL MCP Server
+![API](https://img.shields.io/badge/type-API-blue)
+
+- Link: https://github.com/DeepLcom/deepl-mcp-server
+- Notes: Official DeepL MCP server. Hebrew availability depends on DeepL's current language support.
+
+### loco-mcp
+![Local](https://img.shields.io/badge/type-Local-green)
+
+- Link: https://github.com/valentinperignon/loco-mcp
+- Notes: MCP server for Loco localization platform.
+
+---
+
+## Localization Platforms
+
+Translation Management Systems (TMS) and localization APIs that handle EN↔HE as part of broader i18n workflows.
+
+### SimpleLocalize
+![API](https://img.shields.io/badge/type-API-blue)
+
+- Link: https://simplelocalize.io/localization-api/
+- Notes: Localization API with translation memory and machine translation integrations.
+
+### Lokalise
+- See entry under [APIs](#lokalise).
+
+---
+
+## Document & File Translation
+
+Tools for translating specific file formats (preserving structure/layout).
+
+### ppt-translator
+![Local](https://img.shields.io/badge/type-Local-green)
+
+- Link: https://github.com/daekeun-ml/ppt-translator
+- Notes: Translates PowerPoint files while preserving formatting.
+
+---
+
 ## Contributing
 
 PRs welcome. For each entry please include:
